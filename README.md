@@ -36,6 +36,6 @@ Helps adults in Katowice find someone to do an activity with. React and FastAPI,
 
 I build these as a student, so API usage is a real limit. Credits or a research or student programme would go into live end-to-end testing of the coding agent and into larger evaluation runs for the agent harness.
 
-## Get in touch
+## Languages and location
 
-[LinkedIn](https://www.linkedin.com/in/abishekvenkateswari-ramesh-590469308) · English, German, Polish and Tamil · Katowice, Poland
+English, German, Polish and Tamil · Katowice, Poland
