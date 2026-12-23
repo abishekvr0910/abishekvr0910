@@ -23,7 +23,6 @@ I'm building **FlowPilot**, so you can talk instead of type without sending your
 
 - 🔌 **[claude-harness-acp](https://github.com/abishekvr0910/claude-harness-acp)**: a coding agent any [ACP](https://agentclientprotocol.com) editor can drive
 - 📋 **[AGI_like](https://github.com/abishekvr0910/AGI_inspired)**: AI agents that get graded on their work
-- 🤝 **[CartMate](https://github.com/abishekvr0910/cartmate)**: find company for a short outing (closed pilot in preparation)
 
 ## What I'm doing
 
